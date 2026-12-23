@@ -241,12 +241,12 @@
                 <row>
                     <cell>
                         <text v="v1">
-                            <textual>classes</textual>
+                            <textual>sizingClasses</textual>
                         </text>
                     </cell>
                     <cell>
                         <text v="v1">
-                            <textual>A list of classes that should be applied to the outermost div.</textual>
+                            <textual>A list of classes that should be applied to the outer-most element.</textual>
                         </text>
                     </cell>
                     <cell>
@@ -255,7 +255,6 @@
                         </text>
                     </cell>
                 </row>
-
                 <row>
                     <cell>
                         <text v="v1">
@@ -1940,6 +1939,24 @@
                 <row>
                     <cell>
                         <text v="v1">
+                            <textual>containerClasses</textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>The classes that support Flex Container definitions.
+                            </textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>class list</textual>
+                        </text>
+                    </cell>
+                </row>
+                <row>
+                    <cell>
+                        <text v="v1">
                             <textual>containerStyles</textual>
                         </text>
                     </cell>
@@ -2505,12 +2522,13 @@
                 <row>
                     <cell>
                         <text v="v1">
-                            <textual>classes</textual>
+                            <textual>containerClasses</textual>
                         </text>
                     </cell>
                     <cell>
                         <text v="v1">
-                            <textual>A list of classes that should be applied.</textual>
+                            <textual>The classes that support Flex Container definitions.
+                            </textual>
                         </text>
                     </cell>
                     <cell>
@@ -2765,23 +2783,6 @@
                     <cell>
                         <text v="v1">
                             <textual>string</textual>
-                        </text>
-                    </cell>
-                </row>
-                <row>
-                    <cell>
-                        <text v="v1">
-                            <textual>classes</textual>
-                        </text>
-                    </cell>
-                    <cell>
-                        <text v="v1">
-                            <textual>A list of classes that should be applied.</textual>
-                        </text>
-                    </cell>
-                    <cell>
-                        <text v="v1">
-                            <textual>class list</textual>
                         </text>
                     </cell>
                 </row>
@@ -3959,6 +3960,24 @@
                 <row>
                     <cell>
                         <text v="v1">
+                            <textual>containerClasses</textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>The classes that support Flex Container definitions.
+                            </textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>class list</textual>
+                        </text>
+                    </cell>
+                </row>
+                <row>
+                    <cell>
+                        <text v="v1">
                             <textual>containerStyles</textual>
                         </text>
                     </cell>
@@ -4055,6 +4074,24 @@
                 <row>
                     <cell>
                         <text v="v1">
+                            <textual>containerClasses</textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>The classes that support Flex Container definitions.
+                            </textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>class list</textual>
+                        </text>
+                    </cell>
+                </row>
+                <row>
+                    <cell>
+                        <text v="v1">
                             <textual>containerStyles</textual>
                         </text>
                     </cell>
@@ -4145,6 +4182,24 @@
                     <cell>
                         <text v="v1">
                             <textual>string</textual>
+                        </text>
+                    </cell>
+                </row>
+                <row>
+                    <cell>
+                        <text v="v1">
+                            <textual>containerClasses</textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>The classes that support Flex Container definitions.
+                            </textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>class list</textual>
                         </text>
                     </cell>
                 </row>
@@ -4652,29 +4707,13 @@
                 <row>
                     <cell>
                         <text v="v1">
-                            <textual>classes</textual>
+                            <textual>containerClasses</textual>
                         </text>
                     </cell>
                     <cell>
                         <text v="v1">
-                            <textual>A list of classes that should be applied.</textual>
-                        </text>
-                    </cell>
-                    <cell>
-                        <text v="v1">
-                            <textual>class list</textual>
-                        </text>
-                    </cell>
-                </row>
-                <row>
-                    <cell>
-                        <text v="v1">
-                            <textual>imageClasses</textual>
-                        </text>
-                    </cell>
-                    <cell>
-                        <text v="v1">
-                            <textual>A list of imageClasses that should be applied to the image element.</textual>
+                            <textual>The classes that support Flex Container definitions.
+                            </textual>
                         </text>
                     </cell>
                     <cell>
@@ -4787,23 +4826,6 @@
                     <cell>
                         <text v="v1">
                             <textual>url with anchor</textual>
-                        </text>
-                    </cell>
-                </row>
-                <row>
-                    <cell>
-                        <text v="v1">
-                            <textual>classes</textual>
-                        </text>
-                    </cell>
-                    <cell>
-                        <text v="v1">
-                            <textual>A list of classes that should be applied.</textual>
-                        </text>
-                    </cell>
-                    <cell>
-                        <text v="v1">
-                            <textual>class list</textual>
                         </text>
                     </cell>
                 </row>
@@ -5135,12 +5157,13 @@
                 <row>
                     <cell>
                         <text v="v1">
-                            <textual>classes</textual>
+                            <textual>containerClasses</textual>
                         </text>
                     </cell>
                     <cell>
                         <text v="v1">
-                            <textual>A list of classes that should be applied.</textual>
+                            <textual>The classes that support Flex Container definitions.
+                            </textual>
                         </text>
                     </cell>
                     <cell>
@@ -5365,23 +5388,6 @@
                 <row>
                     <cell>
                         <text v="v1">
-                            <textual>classes</textual>
-                        </text>
-                    </cell>
-                    <cell>
-                        <text v="v1">
-                            <textual>A list of classes that should be applied.</textual>
-                        </text>
-                    </cell>
-                    <cell>
-                        <text v="v1">
-                            <textual>class list</textual>
-                        </text>
-                    </cell>
-                </row>
-                <row>
-                    <cell>
-                        <text v="v1">
                             <textual>columnStyles</textual>
                         </text>
                     </cell>
@@ -5393,6 +5399,24 @@
                     <cell>
                         <text v="v1">
                             <textual>css</textual>
+                        </text>
+                    </cell>
+                </row>
+                <row>
+                    <cell>
+                        <text v="v1">
+                            <textual>containerClasses</textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>The classes that support Flex Container definitions.
+                            </textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>class list</textual>
                         </text>
                     </cell>
                 </row>
@@ -5892,6 +5916,24 @@
                 <row>
                     <cell>
                         <text v="v1">
+                            <textual>containerClasses</textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>The classes that support Flex Container definitions.
+                            </textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>class list</textual>
+                        </text>
+                    </cell>
+                </row>
+                <row>
+                    <cell>
+                        <text v="v1">
                             <textual>containerStyles</textual>
                         </text>
                     </cell>
@@ -5984,12 +6026,13 @@
                 <row>
                     <cell>
                         <text v="v1">
-                            <textual>classes</textual>
+                            <textual>containerClasses</textual>
                         </text>
                     </cell>
                     <cell>
                         <text v="v1">
-                            <textual>A list of classes that should be applied.</textual>
+                            <textual>The classes that support Flex Container definitions.
+                            </textual>
                         </text>
                     </cell>
                     <cell>
@@ -6896,12 +6939,13 @@
                 <row>
                     <cell>
                         <text v="v1">
-                            <textual>classes</textual>
+                            <textual>containerClasses</textual>
                         </text>
                     </cell>
                     <cell>
                         <text v="v1">
-                            <textual>A list of classes that should be applied.</textual>
+                            <textual>The classes that support Flex Container definitions.
+                            </textual>
                         </text>
                     </cell>
                     <cell>
@@ -7082,23 +7126,6 @@
                             <textual>Type</textual>
                         </title>
                     </column>
-                </row>
-                <row>
-                    <cell>
-                        <text v="v1">
-                            <textual>classes</textual>
-                        </text>
-                    </cell>
-                    <cell>
-                        <text v="v1">
-                            <textual>A list of classes that should be applied.</textual>
-                        </text>
-                    </cell>
-                    <cell>
-                        <text v="v1">
-                            <textual>class list</textual>
-                        </text>
-                    </cell>
                 </row>
                 <row>
                     <cell>
@@ -8535,6 +8562,24 @@
                 <row>
                     <cell>
                         <text v="v1">
+                            <textual>containerClasses</textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>The classes that support Flex Container definitions.
+                            </textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>class list</textual>
+                        </text>
+                    </cell>
+                </row>
+                <row>
+                    <cell>
+                        <text v="v1">
                             <textual>containerStyles</textual>
                         </text>
                     </cell>
@@ -8674,6 +8719,24 @@
                     <cell>
                         <text v="v1">
                             <textual>string</textual>
+                        </text>
+                    </cell>
+                </row>
+                <row>
+                    <cell>
+                        <text v="v1">
+                            <textual>containerClasses</textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>The classes that support Flex Container definitions.
+                            </textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>class list</textual>
                         </text>
                     </cell>
                 </row>
@@ -9241,12 +9304,13 @@
                 <row>
                     <cell>
                         <text v="v1">
-                            <textual>classes</textual>
+                            <textual>containerClasses</textual>
                         </text>
                     </cell>
                     <cell>
                         <text v="v1">
-                            <textual>A list of classes that should be applied.</textual>
+                            <textual>The classes that support Flex Container definitions.
+                            </textual>
                         </text>
                     </cell>
                     <cell>
@@ -10348,23 +10412,6 @@
                 <row>
                     <cell>
                         <text v="v1">
-                            <textual>classes</textual>
-                        </text>
-                    </cell>
-                    <cell>
-                        <text v="v1">
-                            <textual>A list of classes that should be applied.</textual>
-                        </text>
-                    </cell>
-                    <cell>
-                        <text v="v1">
-                            <textual>class list</textual>
-                        </text>
-                    </cell>
-                </row>
-                <row>
-                    <cell>
-                        <text v="v1">
                             <textual>content</textual>
                         </text>
                     </cell>
@@ -10954,6 +11001,24 @@
                 <row>
                     <cell>
                         <text v="v1">
+                            <textual>containerClasses</textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>The classes that support Flex Container definitions.
+                            </textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>class list</textual>
+                        </text>
+                    </cell>
+                </row>
+                <row>
+                    <cell>
+                        <text v="v1">
                             <textual>containerStyles</textual>
                         </text>
                     </cell>
@@ -11233,12 +11298,13 @@
                 <row>
                     <cell>
                         <text v="v1">
-                            <textual>classes</textual>
+                            <textual>containerClasses</textual>
                         </text>
                     </cell>
                     <cell>
                         <text v="v1">
-                            <textual>A list of classes that should be applied.</textual>
+                            <textual>The classes that support Flex Container definitions.
+                            </textual>
                         </text>
                     </cell>
                     <cell>
@@ -14119,24 +14185,6 @@
                 <row>
                     <cell>
                         <text v="v1">
-                            <textual>classes</textual>
-                        </text>
-                    </cell>
-                    <cell>
-                        <text v="v1">
-                            <textual>A list of classes that should be applied.</textual>
-                        </text>
-                    </cell>
-                    <cell>
-                        <text v="v1">
-                            <textual>class list</textual>
-                        </text>
-                    </cell>
-                </row>
-
-                <row>
-                    <cell>
-                        <text v="v1">
                             <textual>testMode</textual>
                         </text>
                     </cell>
@@ -14352,23 +14400,6 @@
                 <row>
                     <cell>
                         <text v="v1">
-                            <textual>classes</textual>
-                        </text>
-                    </cell>
-                    <cell>
-                        <text v="v1">
-                            <textual>A list of classes that should be applied.</textual>
-                        </text>
-                    </cell>
-                    <cell>
-                        <text v="v1">
-                            <textual>class list</textual>
-                        </text>
-                    </cell>
-                </row>
-                <row>
-                    <cell>
-                        <text v="v1">
                             <textual>label</textual>
                         </text>
                     </cell>
@@ -14480,7 +14511,7 @@
                 <row>
                     <cell>
                         <text v="v1">
-                            <textual>classes</textual>
+                            <textual>appearanceClasses</textual>
                         </text>
                     </cell>
                     <cell>
@@ -14631,6 +14662,24 @@
                     <cell>
                         <text v="v1">
                             <textual>string</textual>
+                        </text>
+                    </cell>
+                </row>
+                <row>
+                    <cell>
+                        <text v="v1">
+                            <textual>containerClasses</textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>The classes that support Flex Container definitions.
+                            </textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>class list</textual>
                         </text>
                     </cell>
                 </row>
@@ -14807,6 +14856,24 @@
                     <cell>
                         <text v="v1">
                             <textual>string</textual>
+                        </text>
+                    </cell>
+                </row>
+                <row>
+                    <cell>
+                        <text v="v1">
+                            <textual>containerClasses</textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>The classes that support Flex Container definitions.
+                            </textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>class list</textual>
                         </text>
                     </cell>
                 </row>
@@ -15000,6 +15067,24 @@
                     <cell>
                         <text v="v1">
                             <textual>string</textual>
+                        </text>
+                    </cell>
+                </row>
+                <row>
+                    <cell>
+                        <text v="v1">
+                            <textual>containerClasses</textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>The classes that support Flex Container definitions.
+                            </textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>class list</textual>
                         </text>
                     </cell>
                 </row>
@@ -16810,23 +16895,6 @@
                 <row>
                     <cell>
                         <text v="v1">
-                            <textual>classes</textual>
-                        </text>
-                    </cell>
-                    <cell>
-                        <text v="v1">
-                            <textual>A list of classes that should be applied.</textual>
-                        </text>
-                    </cell>
-                    <cell>
-                        <text v="v1">
-                            <textual>class list</textual>
-                        </text>
-                    </cell>
-                </row>
-                <row>
-                    <cell>
-                        <text v="v1">
                             <textual>key</textual>
                         </text>
                     </cell>
@@ -16838,6 +16906,24 @@
                     <cell>
                         <text v="v1">
                             <textual>string</textual>
+                        </text>
+                    </cell>
+                </row>
+                <row>
+                    <cell>
+                        <text v="v1">
+                            <textual>containerClasses</textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>The classes that support Flex Container definitions.
+                            </textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>class list</textual>
                         </text>
                     </cell>
                 </row>
@@ -16937,6 +17023,24 @@
                     <cell>
                         <text v="v1">
                             <textual>string</textual>
+                        </text>
+                    </cell>
+                </row>
+                <row>
+                    <cell>
+                        <text v="v1">
+                            <textual>containerClasses</textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>The classes that support Flex Container definitions.
+                            </textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>class list</textual>
                         </text>
                     </cell>
                 </row>
@@ -17076,6 +17180,24 @@
                     <cell>
                         <text v="v1">
                             <textual>string</textual>
+                        </text>
+                    </cell>
+                </row>
+                <row>
+                    <cell>
+                        <text v="v1">
+                            <textual>containerClasses</textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>The classes that support Flex Container definitions.
+                            </textual>
+                        </text>
+                    </cell>
+                    <cell>
+                        <text v="v1">
+                            <textual>class list</textual>
                         </text>
                     </cell>
                 </row>

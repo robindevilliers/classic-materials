@@ -17,10 +17,13 @@ export default class SubMenuLabelRenderer implements Renderer {
 
         data.content = renderingEngine.renderChildren(element);
 
-        const classManager = new ClassManager(classMappings);
-        classManager.append(element.attributes.flavour, 'text-', 'text-default');
+        const textualClassManager = new ClassManager(classMappings);
         textStyleSupport(data, element, classMappings);
-        data.classes = classManager.toString();
+        data.textualClasses = textualClassManager.toString();
+
+        const appearanceClassManager = new ClassManager(classMappings);
+        appearanceClassManager.append(element.attributes.flavour, 'text-', 'text-default');
+        data.appearanceClasses = appearanceClassManager.toString();
 
         return renderingEngine.render('sub-menu-label.ftl', data);
     }

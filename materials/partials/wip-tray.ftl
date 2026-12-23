@@ -8,7 +8,7 @@
                     <div class="wip-tray-item panel-item">
 
                         <#if customisePanel>
-                            <div id="wip-tray-item-${val.workflowId}-${val.wizardId}" style="${containerStyles}">
+                            <div id="wip-tray-item-${val.workflowId}-${val.wizardId}" class="${containerClasses}" style="${containerStyles}">
                                 ${val.html}
                             </div>
                         <#else>

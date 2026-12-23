@@ -1,3 +1,3 @@
-<div class="card-body" style="${containerStyles}">
+<div class="card-body ${containerClasses}" style="${containerStyles}">
     ${content}
 </div>

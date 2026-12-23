@@ -1,5 +1,5 @@
-<td id="${id}" class="${classes}">
-    <div style="${containerStyles}">
+<td id="${id}">
+    <div class="${containerClasses}" style="${containerStyles}">
         ${content}
     </div>
 </td>

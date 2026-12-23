@@ -8,7 +8,7 @@
                     <div class="user-tray-item panel-item">
 
                         <#if customisePanel>
-                            <div id="user-tray-item-${val.username}" style="${containerStyles}">
+                            <div id="user-tray-item-${val.username}" class="${containerClasses}" style="${containerStyles}">
                                 ${val.html}
                             </div>
                         <#else>

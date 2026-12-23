@@ -1,4 +1,4 @@
-<li class="nav-item dropdown ${classes}">
+<li class="nav-item dropdown">
     ${label}
     <div class="dropdown-menu" aria-labelledby="${id}">
         ${content}

@@ -40,7 +40,7 @@ export default class AccordionItemRenderer implements Renderer {
 
         const classManager = new ClassManager(classMappings);
         flexContainerSupport(data, classManager, element);
-        data.classes = classManager.toString();
+        data.containerClasses = classManager.toString();
 
         return renderingEngine.render('accordion-item.ftl', data);
     }

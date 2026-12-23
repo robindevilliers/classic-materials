@@ -20,7 +20,7 @@ export default class AccordionItemHeaderRenderer implements Renderer {
         const classManager = new ClassManager(classMappings);
         classManager.append(parent!.attributes.flavour, 'bg-', '');
         textStyleSupport(data, element, classMappings);
-        data.classes = classManager.toString();
+        data.appearanceClasses = classManager.toString();
         data.content = renderingEngine.renderChildren(element.children.find(el => isElement(el) && (el as Element).name === 'textual')! as Element);
 
         return renderingEngine.render('accordion-item-header.ftl', data);

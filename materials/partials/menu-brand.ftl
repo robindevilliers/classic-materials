@@ -1,1 +1,1 @@
-<span class="navbar-brand label ${classes} ${textualClasses}" style="${textualStyles}">${content}</span>
+<span class="navbar-brand label ${textualClasses}" style="${textualStyles}">${content}</span>

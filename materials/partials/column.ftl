@@ -1,5 +1,5 @@
-<th id="${id}" class="${classes}" style="${columnStyles}">
-    <div style="${containerStyles}">
+<th id="${id}" style="${columnStyles}">
+    <div class="${containerClasses}" style="${containerStyles}">
         ${content}
     </div>
 </th>

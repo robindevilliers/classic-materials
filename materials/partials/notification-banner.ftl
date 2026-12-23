@@ -19,7 +19,7 @@
             &nbsp;
             <h5 id="title-widget">${title}</h5>
         </div>
-        <div class="notification-banner-content" style="${containerStyles}">
+        <div class="notification-banner-content ${containerClasses}" style="${containerStyles}">
             ${content}
         </div>
     </div>

@@ -1,4 +1,4 @@
-<div id="${id}" class="page-widget ${classes}" style="${containerStyles}">
+<div id="${id}" class="page-widget ${containerClasses}" style="${containerStyles}">
     <#if displayPageHeader!false>
         <div class="header-panel">
             <div class="header">${header}</div>

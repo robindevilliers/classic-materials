@@ -18,7 +18,7 @@ export default class CardHeaderRenderer implements Renderer {
 
         const classManager = new ClassManager(classMappings);
         flexContainerSupport(data, classManager, element);
-        data.classes = classManager.toString();
+        data.containerClasses = classManager.toString();
 
         return renderingEngine.render('card-header.ftl', data);
     }

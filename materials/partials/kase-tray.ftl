@@ -8,7 +8,7 @@
                     <div class="kase-tray-item panel-item">
 
                         <#if customisePanel>
-                            <div id="kase-tray-item-${val.kaseId}" style="${containerStyles}">
+                            <div id="kase-tray-item-${val.kaseId}" class="${containerClasses}" style="${containerStyles}">
                                 ${val.html}
                             </div>
                         <#else>
