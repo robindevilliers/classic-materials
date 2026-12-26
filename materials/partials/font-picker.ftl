@@ -190,39 +190,42 @@
             <span id="error-message-${name}" class="error-message">${error}</span>
         </#if>
     </div>
-    <div class="font-picker-exhibit col col-12 col-lg-6">
-        <h1 class="exhibit-title-primary">
-            Example Typography
-        </h1>
+    <div class="col col-12 col-lg-6">
+        <div class="font-picker-exhibit">
+            <h1 class="exhibit-title-primary">
+                Example Typography
+            </h1>
 
-        <h2 class="exhibit-title-secondary">
-            What is Lorem Ipsum?
-        </h2>
+            <h2 class="exhibit-title-secondary">
+                What is Lorem Ipsum?
+            </h2>
 
-        <div class="exhibit-text text-widget">
-            But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I
-            will give you a complete account of the system, and expound the actual teachings of the great explorer of
-            the truth, the master-builder of human happiness.
-        </div>
-
-        <h2 class="exhibit-title-secondary">
-            Here is a sample.
-        </h2>
-
-        <div class="exhibit-exhibit exhibit-block text-widget blockquote-paragraph">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-            dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex
-            ea commodo consequat.
-        </div>
-
-        <div class="exhibit-label input-widget form-group " style="">
-
-            <label class="form-label label  " style="" for="pkKGlhFWnP">Text Value</label>
-            <div class="input-group">
-                <input id="pkKGlhFWnP" class="form-control form-control-md validate" type="text" name="text"
-                        value="text">
+            <div class="exhibit-text text-widget">
+                But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born
+                and I will give you a complete account of the system, and expound the actual teachings of the great
+                explorer of the truth, the master-builder of human happiness.
             </div>
-            <span id="error-message-text" class="error-message">Input error message</span>
+
+            <h2 class="exhibit-title-secondary">
+                Here is a sample.
+            </h2>
+
+            <div class="exhibit-exhibit exhibit-block text-widget blockquote-paragraph">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+                ex
+                ea commodo consequat.
+            </div>
+
+            <div class="exhibit-label input-widget form-group " style="">
+
+                <label class="form-label label  " style="" for="pkKGlhFWnP">Text Value</label>
+                <div class="input-group">
+                    <input id="pkKGlhFWnP" class="form-control form-control-md validate" type="text" name="text"
+                            value="text">
+                </div>
+                <span id="error-message-text" class="error-message">Input error message</span>
+            </div>
         </div>
     </div>
 </div>

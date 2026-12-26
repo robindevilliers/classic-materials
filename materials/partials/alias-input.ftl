@@ -3,7 +3,7 @@
             for="${id}">${content}</label>
     <div class="input-group">
         <input id="${id}" class="form-control validate ${appearanceClasses}" type="text"
-                style="${appearanceStyles}"
+                style="${appearanceStyles}" autocapitalize="none"
                 <#if maxlength??>maxlength="${maxlength}"</#if> <#if disabled??>disabled</#if> name="${name}"
                 value="${value!}"
         />

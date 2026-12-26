@@ -122,6 +122,10 @@ $(function () {
     }
 
     function renderColor() {
+        if (!hasValue) {
+            return;
+        }
+
         function applyLuminosity(amt) {
 
             if (luminosityValue > 0.5) {
@@ -222,8 +226,8 @@ $(function () {
 
     processDrag(colorPickerDisc, function (event) {
         processColorPickerEvent(event);
-        renderColor();
         hasValue = true;
+        renderColor();
     });
 
     processDrag(luminosity, function (event) {
