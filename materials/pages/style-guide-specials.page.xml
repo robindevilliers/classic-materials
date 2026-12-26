@@ -813,14 +813,15 @@
                 margin="0.25em 1em" v="v1" error="There is some error.">
                 <textual>Select Card</textual>
                 <select-panel-item default="false" key="FIRST" v="v1">
-                    <card type="page" page="style-guide-landing.html"
-                        width="300px" flexShrink="0" margin="0em 0em 0em 1em" v="v1">
+                    <card type="page" page="style-guide-landing.html" v="v1">
+                        <card-header>
+                            <title size="SMALLER" v="v1">
+                                <textual>Lorem Ipsum (some wider text)</textual>
+                            </title>
+                        </card-header>
                         <image src="temp0.jpg" alt="Image of Suzi" title="Suzi Profile Picture" height="200px"
                             width="300px" v="v1"/>
                         <card-body orientation="COLUMN">
-                            <title size="SMALLER" v="v1">
-                                <textual>Lorem Ipsum</textual>
-                            </title>
                             <text paragraphStyle="PLAIN" v="v1">
                                 <textual>
                                     Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium
@@ -832,14 +833,62 @@
                     </card>
                 </select-panel-item>
                 <select-panel-item default="false" key="SECOND" v="v1">
-                    <card type="page" page="style-guide-landing.html"
-                        width="300px" flexShrink="0" margin="0em 0em 0em 1em" v="v1">
-                        <image src="temp1.jpg" alt="Image of Suzi" title="Suzi Profile Picture" height="200px"
-                            width="300px" v="v1"/>
-                        <card-body orientation="COLUMN">
+                    <card type="page" page="style-guide-landing.html" v="v1">
+                        <card-header>
                             <title size="SMALLER" v="v1">
                                 <textual>Lorem Ipsum</textual>
                             </title>
+                        </card-header>
+                        <image src="temp1.jpg" alt="Image of Suzi" title="Suzi Profile Picture" height="200px"
+                            width="300px" v="v1"/>
+                        <card-body orientation="COLUMN">
+                            <text paragraphStyle="PLAIN" v="v1">
+                                <textual>
+                                    Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium
+                                    doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore
+                                    veritatis.
+                                </textual>
+                            </text>
+                        </card-body>
+                    </card>
+                </select-panel-item>
+            </select-panel>
+
+            <text v="v1">
+                <textual>
+                    The Select Panel wrapping behaviour favours the card-header when images are not present.
+                </textual>
+            </text>
+
+            <select-panel reference="choice" type="STRING" required="false" cardinality="MULTIPLE_SELECT"
+                margin="0.25em 1em" v="v1" error="There is some error.">
+                <textual>Select Card</textual>
+                <select-panel-item default="false" key="FIRST" v="v1">
+                    <card type="page" page="style-guide-landing.html" v="v1">
+                        <card-header>
+                            <title size="SMALLER" v="v1">
+                                <textual>Lorem Ipsum (some wider text)</textual>
+                            </title>
+                        </card-header>
+                        <card-body orientation="COLUMN">
+                            <text paragraphStyle="PLAIN" v="v1">
+                                <textual>
+                                    Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium
+                                    doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore
+                                    veritatis.
+                                </textual>
+                            </text>
+                        </card-body>
+                    </card>
+                </select-panel-item>
+                <select-panel-item default="false" key="SECOND" v="v1">
+                    <card type="page" page="style-guide-landing.html" v="v1">
+                        <card-header>
+                            <title size="SMALLER" v="v1">
+                                <textual>Lorem Ipsum</textual>
+                            </title>
+                        </card-header>
+                        <card-body orientation="COLUMN">
                             <text paragraphStyle="PLAIN" v="v1">
                                 <textual>
                                     Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium

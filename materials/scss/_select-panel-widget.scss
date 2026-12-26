@@ -12,6 +12,7 @@
     .select-panel-content {
       display: flex;
       flex-direction: row;
+      flex-wrap: wrap;
     }
 
     .select-panel-item {
@@ -21,6 +22,16 @@
       padding: unset;
       margin: 0.25em;
       border-radius: .25em;
+
+      &:has(img), &:has(.card-header) {
+        width: min-content;
+      }
+
+      &:not(:has(img)) {
+        .card-header {
+          width: max-content;
+        }
+      }
 
       .card-widget {
         height: 100%;
