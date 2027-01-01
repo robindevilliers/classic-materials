@@ -22,4 +22,10 @@
     display: flex;
     flex-direction: column;
   }
+
+  .image-widget {
+    img {
+      width: 100%;
+    }
+  }
 }
